@@ -1,0 +1,14 @@
+packages:
+  "framer-motion": "For stunning page transitions and scroll animations"
+  "zustand": "For simple, fast global state management (cart and admin token)"
+  "react-hook-form": "For form state management"
+  "@hookform/resolvers": "For Zod schema validation in forms"
+  "zod": "For client-side form validation"
+  "lucide-react": "For beautiful vector icons"
+
+images: []
+
+notes:
+  - "Using provided webp images /csb-sign.webp and /csb-interior.webp for the primary assets as requested."
+  - "Using Zustand for persisted global cart state and admin token management."
+  - "Admin token is passed via 'x-admin-token' header to protected React Query hooks."
